@@ -4,7 +4,7 @@ My daily journal and projects on the way to becoming a cloud engineer. Target: A
 
 ## Target role
 
-[AWS Solutions Architect]
+Cloud Support Associate
 
 ## Projects
 
