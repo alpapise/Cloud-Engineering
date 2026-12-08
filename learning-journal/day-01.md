@@ -72,7 +72,7 @@ Biggest items in my home directory: `.cache` (52 MiB) and `.mozilla` (28 MiB).
 
 ## Reflection
 
-Getting re-acclimated  to the the linux CLI was quite humbling but very satisfying when you get it right
+Getting re-acclimated  to the the Linux CLI was quite humbling but very satisfying when you get it right
 ## Next Steps
 
 - [ ] Confirm process 9989 is stopped
