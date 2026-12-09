@@ -233,6 +233,8 @@ Confirmed that port 80 resumed listening and the custom webpage returned HTTP 20
 
 **Practical incident assessment: 12/15 (80%)**
 
+[Standalone incident report](../linux-labs/nginx-incident-001.md)
+
 ## 7. Applying Linux Troubleshooting to AWS
 
 The Nginx outage demonstrated the risks of relying on a single web server.
@@ -302,6 +304,8 @@ Today's assessments identified several gaps in my independent technical recall.
 | Log analysis | `grep -c` counts matching lines; `tail -n` displays the final specified number of lines. |
 | Networking ports | Additional memorization and practical reinforcement required. |
 | Recovery verification | Validate service, network and application functionality independently. |
+
+[Linux command reference](../study-notes/linux-command-cheat-sheet.md)
 
 ## 10. Day 3 Objectives
 
