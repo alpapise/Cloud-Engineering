@@ -17,6 +17,13 @@ Cloud Support Associate
 ## Learning journal
 
 - [Day 1: AWS and Linux fundamentals](learning-journal/day-01.md)
+- [Day 2: Linux administration, networking and web server troubleshooting](learning-journal/day-02.md)
+
+## Practical labs and study resources
+
+- [INC-001: Nginx service outage and recovery](linux-labs/nginx-incident-001.md) — controlled local outage, diagnosis and recovery verification.
+- [Linux command cheat sheet](study-notes/linux-command-cheat-sheet.md) — command reference for Days 1–2.
+
 
 ## Rules I follow
 
