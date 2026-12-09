@@ -333,3 +333,23 @@ My next priority is to reinforce these fundamentals before progressing to more c
 **Day 2 Status:** Practical objectives completed; retention reinforcement required.
 
 **Total AWS infrastructure cost:** $0 — practical labs performed locally.
+
+## Lab evidence
+
+### 1. Linux permissions and ownership
+![Linux permissions and ownership](../assets/day-02/linux-permissions.png)
+
+### 2. Network diagnostics
+![Network diagnostics](../assets/day-02/network-diagnostics.png)
+
+### 3. Nginx deployment and service status
+![Nginx deployment](../assets/day-02/nginx-deployment.png)
+
+### 4. Nginx access log verification
+![Nginx access logs](../assets/day-02/nginx-access-logs.png)
+
+### 5. Nginx incident and recovery timeline
+![Nginx incident recovery](../assets/day-02/nginx-incident-recovery.png)
+
+### 6. Custom web page
+![Custom web page](../assets/day-02/custom-webpage.png)
