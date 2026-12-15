@@ -18,12 +18,16 @@ Cloud Support Associate
 
 - [Day 1: AWS and Linux fundamentals](learning-journal/day-01.md)
 - [Day 2: Linux administration, networking and web server troubleshooting](learning-journal/day-02.md)
+- [December 14: Subnetting, routing and Linux review (Day 4)](learning-journal/day-04.md)
 
 ## Practical labs and study resources
 
 - [INC-001: Nginx service outage and recovery](linux-labs/nginx-incident-001.md) — controlled local outage, diagnosis and recovery verification.
 - [Linux command cheat sheet](study-notes/linux-command-cheat-sheet.md) — command reference for Days 1–2.
 
+
+- [NET-001–005: IPv4 subnetting and routing](networking-labs/net-001-005.md) — five Packet Tracer labs.
+- [Sequential Formula Method](study-notes/sequential-formula-method.md) — worked IPv4 subnet calculation.
 
 ## Rules I follow
 
