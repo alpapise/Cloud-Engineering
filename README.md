@@ -19,6 +19,7 @@ Cloud Support Associate
 - [Day 1: AWS and Linux fundamentals](learning-journal/day-01.md)
 - [Day 2: Linux administration, networking and web server troubleshooting](learning-journal/day-02.md)
 - [December 14: Subnetting, routing and Linux review (Day 4)](learning-journal/day-04.md)
+- [Day 5: NAT, PAT and network incident response](learning-journal/day-05.md)
 
 ## Practical labs and study resources
 
@@ -28,6 +29,9 @@ Cloud Support Associate
 
 - [NET-001–005: IPv4 subnetting and routing](networking-labs/net-001-005.md) — five Packet Tracer labs.
 - [Sequential Formula Method](study-notes/sequential-formula-method.md) — worked IPv4 subnet calculation.
+
+- [NET-006: NAT overload (PAT)](networking-labs/net-006-nat.md) — verified address translations for two hosts.
+- [NET-INC-001: Duplicate IPv4 address and incorrect ARP mapping](networking-labs/net-inc-001-duplicate-ip.md) — packet-level investigation and verified recovery.
 
 ## Rules I follow
 
