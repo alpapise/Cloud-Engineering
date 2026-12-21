@@ -18,6 +18,7 @@ Cloud Support Associate
 
 - [Day 1: AWS and Linux fundamentals](learning-journal/day-01.md)
 - [Day 2: Linux administration, networking and web server troubleshooting](learning-journal/day-02.md)
+- [Day 3: Packet Tracer and networking diagnostics (retrospective)](learning-journal/day-03.md)
 - [December 14: Subnetting, routing and Linux review (Day 4)](learning-journal/day-04.md)
 - [Day 5: NAT, PAT and network incident response](learning-journal/day-05.md)
 
