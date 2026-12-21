@@ -21,6 +21,8 @@ Cloud Support Associate
 - [December 14: Subnetting, routing and Linux review (Day 4)](learning-journal/day-04.md)
 - [Day 5: NAT, PAT and network incident response](learning-journal/day-05.md)
 
+- [December 20: AWS VPC networking and EC2 web server](learning-journal/2026-12-20.md)
+
 ## Practical labs and study resources
 
 - [INC-001: Nginx service outage and recovery](linux-labs/nginx-incident-001.md) — controlled local outage, diagnosis and recovery verification.
@@ -32,6 +34,8 @@ Cloud Support Associate
 
 - [NET-006: NAT overload (PAT)](networking-labs/net-006-nat.md) — verified address translations for two hosts.
 - [NET-INC-001: Duplicate IPv4 address and incorrect ARP mapping](networking-labs/net-inc-001-duplicate-ip.md) — packet-level investigation and verified recovery.
+
+- [AWS VPC: EC2 web server and connectivity troubleshooting](networking-labs/aws-vpc-ec2-2026-12-20.md) — public subnet, security controls, SSH incident and Nginx verification.
 
 ## Rules I follow
 
