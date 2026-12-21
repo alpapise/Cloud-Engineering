@@ -13,4 +13,9 @@ Add your original screenshots to this folder using the names below. Do not creat
 | browser-http-success.png | Nginx public page (redact address) |
 | ebs-cleanup.png | Instance termination / volume verification, if captured |
 
-Screenshots are pending; only include those actually captured. No need to recreate deleted resources merely to obtain a screenshot. The journal documents the outcomes separately.
+Two redacted screenshots have been added:
+
+- [Nginx public webpage](browser-http-success.png) — external browser access demonstrated.
+- [EC2 running-instance list](ec2-no-running-instances.png) — no matching running instances in Ohio; the prior instance ID is no longer found. This does not independently prove EBS deletion or full resource cleanup.
+
+Remaining screenshots are pending; only include those actually captured. No need to recreate deleted resources merely to obtain a screenshot. The journal documents the outcomes separately.
