@@ -23,6 +23,7 @@ Cloud Support Associate
 - [Day 5: NAT, PAT and network incident response](learning-journal/day-05.md)
 
 - [December 20: AWS VPC networking and EC2 web server](learning-journal/2026-12-20.md)
+- [December 24: Linux and networking practice](learning-journal/2026-12-24.md)
 
 ## Practical labs and study resources
 
